@@ -1,0 +1,21 @@
+{
+  "name": "MJ ADMIN V15 - RED SUPREME",
+  "short_name": "MJ ADMIN",
+  "description": "Painel de Controle de Acesso Red Supreme",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#ff0000",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/709/709612.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/709/709612.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
